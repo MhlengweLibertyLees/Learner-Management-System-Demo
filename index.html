@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Learner Management System — Gallery</title>
+  <meta name="description" content="A Java EE Learner Management System (Servlets, JSP, JPA) with features to add, search, update, and delete learner records." />
+  <meta property="og:title" content="Learner Management System — Gallery" />
+  <meta property="og:description" content="Screenshots and overview of a Java EE LMS built with Servlets, JSP, and JPA." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title">Learner Management System</h1>
+      <p class="site-subtitle">A Java EE Web Application to manage learner records using Servlets, JSPs, and JPA.</p>
+
+      <div class="cards">
+        <section class="card">
+          <h2>Features</h2>
+          <ul class="checklist">
+            <li><strong>Add:</strong> Create learner records</li>
+            <li><strong>Search:</strong> Find learners by criteria</li>
+            <li><strong>Update:</strong> Modify qualifications and details</li>
+            <li><strong>Delete:</strong> Remove learner information</li>
+            <li><strong>Display:</strong> View all learners</li>
+            <li><strong>Partial search:</strong> Match by name fragments</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>Technologies</h2>
+          <ul class="bullets">
+            <li><strong>Java EE:</strong> Servlets and JSP</li>
+            <li><strong>JPA:</strong> Java Persistence API</li>
+            <li><strong>IDE:</strong> NetBeans</li>
+            <li><strong>Server:</strong> GlassFish</li>
+            <li><strong>Database:</strong> JavaDB (Derby)</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>How to run (LMS)</h2>
+          <ol class="steps">
+            <li><strong>Clone/Download:</strong> Get the repo 
+              <a href="https://github.com/MhlengweLibertyLees/LearnerManagementSystem" target="_blank" rel="noopener">MhlengweLibertyLees/LearnerManagementSystem</a> and extract everything.</li>
+            <li><strong>Open in NetBeans:</strong> Open <em>Learner Management System</em> (web app) and <em>LearnerEJB</em> (EJB module).</li>
+            <li><strong>Build EJB:</strong> Clean and Build <em>LearnerEJB</em> to generate <code>LearnerEJB.jar</code> in <code>dist/</code>.</li>
+            <li><strong>Link JAR:</strong> In <em>Learner Management System</em> → Properties → Libraries → Add JAR/Folder → select <code>LearnerEJB/dist/LearnerEJB.jar</code>.</li>
+            <li><strong>Database:</strong> Start Derby (JavaDB). Create or use the provided DB. Default credentials: <code>app / 123</code>.</li>
+            <li><strong>GlassFish JDBC pool:</strong> In Admin Console: Resources → JDBC → JDBC Connection Pools → New. Use <code>org.apache.derby.jdbc.ClientDataSource</code> and set:
+              <br>ServerName=localhost, PortNumber=1527, DatabaseName=YourDB, User=app, Password=123.</li>
+            <li><strong>JNDI resource:</strong> Create JDBC Resource (e.g., <code>jdbc/LearnerDS</code>) and match in <code>persistence.xml</code>.</li>
+            <li><strong>Build & deploy:</strong> Clean and Build the web app (WAR), Deploy to GlassFish, then Run.</li>
+            <li><strong>Open UI:</strong> Visit <code>http://localhost:8080/LearnerManagementSystem/</code> to view the LMS as in the screenshots.</li>
+          </ol>
+        </section>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="gallery" class="gallery-section">
+      <h2>LMS screenshots</h2>
+      <p class="gallery-note">Click any image to view it larger. Use Esc or click outside to close.</p>
+
+      <div class="gallery" role="list">
+        <figure class="gallery-item" role="listitem">
+          <a href="images/home%20page.png" data-caption="Home page">
+            <img src="images/home%20page.png" alt="LMS home page" loading="lazy" />
+          </a>
+          <figcaption>Home page</figcaption>
+        </figure>
+        <figure class="gallery-item" role="listitem">
+          <a href="images/options%20page.png" data-caption="Options page">
+            <img src="images/options%20page.png" alt="Options page with navigation" loading="lazy" />
+          </a>
+          <figcaption>Options page</figcaption>
+        </figure>
+        <figure class="gallery-item" role="listitem">
+          <a href="images/add%20student.png" data-caption="Add student">
+            <img src="images/add%20student.png" alt="Form to add a new learner" loading="lazy" />
+          </a>
+          <figcaption>Add student</figcaption>
+        </figure>
+        <figure class="gallery-item" role="listitem">
+          <a href="images/update%20qualification.png" data-caption="Update qualification">
+            <img src="images/update%20qualification.png" alt="Update learner qualification page" loading="lazy" />
+          </a>
+          <figcaption>Update qualification</figcaption>
+        </figure>
+        <figure class="gallery-item" role="listitem">
+          <a href="images/search%20student.png" data-caption="Search student">
+            <img src="images/search%20student.png" alt="Search for a learner" loading="lazy" />
+          </a>
+          <figcaption>Search student</figcaption>
+        </figure>
+        <figure class="gallery-item" role="listitem">
+          <a href="images/display%20students.png" data-caption="Display students">
+            <img src="images/display%20students.png" alt="Table listing all learners" loading="lazy" />
+          </a>
+          <figcaption>Display students</figcaption>
+        </figure>
+        <figure class="gallery-item" role="listitem">
+          <a href="images/display%20range%20students.png" data-caption="Display range students">
+            <img src="images/display%20range%20students.png" alt="Display learners in a specific range" loading="lazy" />
+          </a>
+          <figcaption>Display range students</figcaption>
+        </figure>
+        <figure class="gallery-item" role="listitem">
+          <a href="images/delete%20student.png" data-caption="Delete student">
+            <img src="images/delete%20student.png" alt="Delete learner confirmation" loading="lazy" />
+          </a>
+          <figcaption>Delete student</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="site-footer">
+  <div class="container">
+    <p><strong>Note:</strong> These images show how the real Learner Management System web application looks — they are screenshots of a running web application. This is not a live, functional application; it is a visual guide to help you set up and run the Learner Management System web application.</p>
+    <p>© <span id="year"></span> Liberty Engetelo Chauke &nbsp;|&nbsp; Contact: <a href="tel:+27638045803">(+27) 063 804 5803</a> &nbsp;|&nbsp; 
+      <a href="mailto:libertyengetelo@gmail.com">libertyengetelo@gmail.com</a> &nbsp;|&nbsp; 
+      LinkedIn: <a href="https://www.linkedin.com/in/liberty-chauke-320188291" target="_blank" rel="noopener">www.linkedin.com/in/liberty-chauke-320188291</a>
+    </p>
+  </div>
+</footer>
+
+<script>
+  // Auto-set current year for copyright
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+
+
+  <!-- Lightbox dialog -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button class="lightbox-close" aria-label="Close">✕</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
